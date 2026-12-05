@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/jest-when": "^3.5.0",
+    "@types/jest-when": "^4.0.0",
     "jest": "^30.0.4",
     "jest-util": "^30.4.1",
     "jest-when": "^4.0.3",
